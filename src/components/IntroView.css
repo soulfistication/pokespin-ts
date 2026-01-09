@@ -1,0 +1,154 @@
+.intro-view {
+  min-height: 100vh;
+  background-color: rgb(222, 241, 252);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.intro-content {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.intro-spacer {
+  flex: 1;
+}
+
+.intro-title {
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+.intro-info {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.intro-description {
+  font-size: 18px;
+  text-align: center;
+  padding: 0 16px;
+}
+
+.intro-divider {
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.1);
+  margin: 0 16px;
+}
+
+.intro-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  padding: 0 16px;
+}
+
+.intro-stats-title {
+  font-weight: 600;
+}
+
+.intro-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 40px;
+}
+
+.intro-button {
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.intro-button:hover {
+  opacity: 0.9;
+}
+
+.intro-button:active {
+  opacity: 0.7;
+}
+
+.intro-button-primary {
+  background-color: #007AFF;
+  color: white;
+}
+
+.intro-button-secondary {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #FF3B30;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.alert-dialog {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.alert-dialog h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.alert-dialog p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.alert-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.alert-button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.alert-button-cancel {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.alert-button-destructive {
+  background-color: #FF3B30;
+  color: white;
+}
